@@ -1,0 +1,30 @@
+/* Write your CSS here */
+// File: src/components/SuggestionItem/index.css
+
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e6eef8;
+}
+
+.suggestion-text {
+  margin: 0;
+  color: #475569;
+  font-size: 16px;
+}
+
+.arrow-button {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+}
+
+.arrow-img {
+  width: 18px;
+  height: 18px;
+}
